@@ -1,0 +1,123 @@
+<resources>
+    <string name="app_name">30 Days in Minecraft</string>
+
+    <!-- Tip 1 -->
+    <string name="tip1_title">Start with the Basics</string>
+    <string name="tip1_desc">Like punching your first tree, master the fundamentals before chasing advanced goals.</string>
+
+    <!-- Tip 2 -->
+    <string name="tip2_title">Prepare Before Nightfall</string>
+    <string name="tip2_desc">Plan ahead and handle responsibilities early to avoid last-minute stress.</string>
+
+    <!-- Tip 3 -->
+    <string name="tip3_title">Light Up Your Environment</string>
+    <string name="tip3_desc">Keep your space organized and your goals clear to prevent problems from appearing.</string>
+
+    <!-- Tip 4 -->
+    <string name="tip4_title">Upgrade Your Tools</string>
+    <string name="tip4_desc">Improving your skills and resources makes work faster and easier.</string>
+
+    <!-- Tip 5 -->
+    <string name="tip5_title">Don’t Take Risky Shortcuts</string>
+    <string name="tip5_desc">Avoid decisions that save time now but create bigger problems later.</string>
+
+    <!-- Tip 6 -->
+    <string name="tip6_title">Work Smart</string>
+    <string name="tip6_desc">Focus your effort where results are most likely.</string>
+
+    <!-- Tip 7 -->
+    <string name="tip7_title">Always Have Backups</string>
+    <string name="tip7_desc">Keep extra plans, resources, or savings for unexpected situations.</string>
+
+    <!-- Tip 8 -->
+    <string name="tip8_title">Stay Organized</string>
+    <string name="tip8_desc">A clean system saves time and reduces stress.</string>
+
+    <!-- Tip 9 -->
+    <string name="tip9_title">Build Good Habits</string>
+    <string name="tip9_desc">Create routines that produce steady long-term results.</string>
+
+    <!-- Tip 10 -->
+    <string name="tip10_title">Rest Matters</string>
+    <string name="tip10_desc">Recovery improves focus, energy, and productivity.</string>
+
+    <!-- Tip 11 -->
+    <string name="tip11_title">Explore New Opportunities</string>
+    <string name="tip11_desc">Growth comes from trying new environments and experiences.</string>
+
+    <!-- Tip 12 -->
+    <string name="tip12_title">Track Your Progress</string>
+    <string name="tip12_desc">Monitoring your progress helps you stay motivated and focused.</string>
+
+    <!-- Tip 13 -->
+    <string name="tip13_title">Prepare Before Acting</string>
+    <string name="tip13_desc">Preparation improves outcomes and reduces mistakes.</string>
+
+    <!-- Tip 14 -->
+    <string name="tip14_title">Invest in Learning</string>
+    <string name="tip14_desc">Continuous improvement increases your long-term value.</string>
+
+    <!-- Tip 15 -->
+    <string name="tip15_title">Work with Others</string>
+    <string name="tip15_desc">Collaboration helps you achieve more than working alone.</string>
+
+    <!-- Tip 16 -->
+    <string name="tip16_title">Automate Repetitive Tasks</string>
+    <string name="tip16_desc">Systems and routines save time and mental energy.</string>
+
+    <!-- Tip 17 -->
+    <string name="tip17_title">Protect Your Time</string>
+    <string name="tip17_desc">Set boundaries to protect your energy and priorities.</string>
+
+    <!-- Tip 18 -->
+    <string name="tip18_title">Use the Right Method</string>
+    <string name="tip18_desc">Choosing the correct approach makes work more efficient.</string>
+
+    <!-- Tip 19 -->
+    <string name="tip19_title">Set Clear Goals</string>
+    <string name="tip19_desc">Direction keeps your daily actions meaningful.</string>
+
+    <!-- Tip 20 -->
+    <string name="tip20_title">Build Strong Foundations</string>
+    <string name="tip20_desc">Stable habits support long-term growth.</string>
+
+    <!-- Tip 21 -->
+    <string name="tip21_title">Face Problems Early</string>
+    <string name="tip21_desc">Small problems are easier to solve than big ones.</string>
+
+    <!-- Tip 22 -->
+    <string name="tip22_title">Learn from Failure</string>
+    <string name="tip22_desc">Mistakes are part of progress and improvement.</string>
+
+    <!-- Tip 23 -->
+    <string name="tip23_title">Be Consistent</string>
+    <string name="tip23_desc">Small daily effort leads to big results over time.</string>
+
+    <!-- Tip 24 -->
+    <string name="tip24_title">Remove Distractions</string>
+    <string name="tip24_desc">Focus only on what adds value to your goals.</string>
+
+    <!-- Tip 25 -->
+    <string name="tip25_title">Focus on Essentials</string>
+    <string name="tip25_desc">During important tasks, keep things simple and focused.</string>
+
+    <!-- Tip 26 -->
+    <string name="tip26_title">Prepare for Big Challenges</string>
+    <string name="tip26_desc">Major goals require planning and strategy.</string>
+
+    <!-- Tip 27 -->
+    <string name="tip27_title">Don’t Let Your Hearts Go Empty</string>
+    <string name="tip27_desc">Even the strongest player needs food and rest. If you keep running without recovery, you’ll burn out faster than a wooden house near lava.</string>
+
+    <!-- Tip 28 -->
+    <string name="tip28_title">Don’t Build a Castle on Day One</string>
+    <string name="tip28_desc">Start with a dirt house if you must. Great worlds are built block by block, not in creative mode.</string>
+
+    <!-- Tip 29 -->
+    <string name="tip29_title">Learn the Game Mechanics</string>
+    <string name="tip29_desc">Before blaming the game, make sure you actually know how it works. Creepers aren’t unfair—you just forgot the torches.</string>
+
+    <!-- Tip 30 -->
+    <string name="tip30_title">Stop Grinding and Enjoy the World</string>
+    <string name="tip30_desc">Sometimes the best progress is watching the sunset, exploring, or showing off your base. It’s not just survival—it’s your world.</string>
+</resources>
